@@ -11,9 +11,11 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-ocean/10 bg-ivory/90 backdrop-blur">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-4">
-        <Link href="/" className="min-w-0" onClick={() => setOpen(false)}>
+        <Link href="/" className="min-w-0 shrink" onClick={() => setOpen(false)}>
           <p className="font-display text-2xl leading-none text-ocean">{site.shortName}</p>
-          <p className="mt-1 text-[10px] uppercase tracking-[0.22em] text-turquoise">Park and Resort</p>
+          <p className="mt-1 max-w-[11.5rem] text-[9px] uppercase leading-tight tracking-[0.12em] text-turquoise sm:max-w-none sm:text-[10px] sm:tracking-[0.18em]">
+            {site.wordmarkLine}
+          </p>
         </Link>
 
         <nav className="hidden items-center gap-6 text-sm font-medium text-ocean lg:flex">

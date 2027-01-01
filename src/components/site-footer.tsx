@@ -7,6 +7,7 @@ export function SiteFooter() {
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:grid-cols-2 lg:grid-cols-5">
         <div className="sm:col-span-1">
           <p className="font-display text-3xl text-white">{site.shortName}</p>
+          <p className="mt-2 text-[10px] uppercase tracking-[0.18em] text-turquoise">{site.wordmarkLine}</p>
           <p className="mt-3 text-sm text-ivory/80">{site.location}</p>
           <p className="mt-1 text-sm text-ivory/70">{site.sampleNote}</p>
         </div>

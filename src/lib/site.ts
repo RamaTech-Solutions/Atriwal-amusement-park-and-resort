@@ -1,6 +1,7 @@
 export const site = {
   name: "Atriwal Amusement Park and Resort",
   shortName: "Atriwal",
+  wordmarkLine: "Amusement Park and Resort",
   location: "Indore, Madhya Pradesh",
   phoneDisplay: "+91 90000 00000",
   phoneTel: "+919000000000",
